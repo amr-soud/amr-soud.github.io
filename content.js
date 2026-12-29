@@ -37,7 +37,7 @@ window.SITE = {
       title: { ar: "أطلس", en: "Atlas" },
       note: { ar: "علامتي للملابس، من الهوية والتصميم إلى الوقوف أمام الكاميرا", en: "My clothing brand, from identity and design to standing in front of the camera" },
       color: "#7a1a2f",
-      images: ["images/atlas/1.jpg", "images/atlas/2.jpg", "images/atlas/3.jpg"]
+      images: ["images/atlas/1.jpg", "images/atlas/2.jpg", "images/atlas/3.jpg", "images/atlas/4.jpg"]
     },
     {
       title: { ar: "حملات إعلانية", en: "Campaigns" },
@@ -60,7 +60,7 @@ window.SITE = {
       title: { ar: "تصميم جرافيك", en: "Graphic design" },
       note: { ar: "بوسترات وتصاميم سوشيال ميديا", en: "Posters and social media design" },
       color: "#4a5468",
-      images: ["images/design/1.jpg", "images/design/2.jpg"]
+      images: ["images/design/1.jpg", "images/design/2.jpg", "images/design/3.jpg"]
     }
   ],
 
