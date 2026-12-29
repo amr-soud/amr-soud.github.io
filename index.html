@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio</title>
+<meta name="description" content="عمرو سعود، مصمم جرافيك وصانع محتوى وصاحب علامة الملابس أطلس.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23101d3a'/%3E%3Cpath d='M20 18v-3c0-3 4-3 4-6a4 4 0 0 0-8 0M20 18 5 29h30z' fill='none' stroke='white' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Readex+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hanger" viewBox="0 0 40 34">
+    <path d="M20 14v-3c0-3 4-3 4-6a4 4 0 0 0-8 0M20 14 4 26q-2 4 2 4h28q4 0 2-4z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="top">
+  <a class="brand" href="#home"><span id="mark"><svg><use href="#hanger"/></svg></span><b data-c="name"></b></a>
+  <nav>
+    <a href="#work" data-t="navWork"></a>
+    <a href="#about" class="wide" data-t="navAbout"></a>
+    <a href="#contact" data-t="navContact"></a>
+    <button id="lang" type="button"></button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="pitch">
+      <h1><span data-c="hero.line1"></span> <span class="patch" data-c="hero.line2"></span></h1>
+      <p data-c="hero.intro"></p>
+      <div class="cta">
+        <a class="btn" data-wa data-t="whatsappMe"></a>
+        <a class="link" href="#work" data-t="seeWork"></a>
+      </div>
+    </div>
+
+    <div class="rack" dir="ltr">
+      <div class="bar"></div>
+      <button id="shirt" type="button">
+        <svg viewBox="-24 0 484 540" aria-hidden="true">
+          <path class="ln" d="M200 82V56c0-14 22-12 22-32a19 19 0 0 0-38 0" stroke-width="8"/>
+          <g class="legs">
+            <path class="ln" d="M150 400v96M250 400v96" stroke-width="26"/>
+            <path d="M150 400v96M250 400v96" stroke="#fff" stroke-width="13" fill="none"/>
+            <path class="shoe" d="M164 484v34h-62q-4-24 30-26l6-8zM236 484v34h62q4-24-30-26l-6-8z"/>
+          </g>
+          <path class="ln" d="M38 216Q0 268 40 304" stroke-width="28"/>
+          <path d="M38 216Q0 268 40 304" stroke="#fff" stroke-width="15" fill="none"/>
+          <circle class="skin" cx="44" cy="308" r="20"/>
+          <g class="wave">
+            <path class="ln" d="M362 216Q414 236 418 174" stroke-width="28"/>
+            <path d="M362 216Q414 236 418 174" stroke="#fff" stroke-width="15" fill="none"/>
+            <path class="skin" d="M402 166l-8-26q3-11 13-4l4 10 1-24q8-10 15 0l1 24 8-16q12-3 11 8l-9 32q-18 22-36-4z"/>
+          </g>
+          <ellipse cx="200" cy="92" rx="50" ry="17" fill="#b9bfd9" stroke="#0a0a0a" stroke-width="7"/>
+          <path class="skin body" d="M150 88C162 126 238 126 250 88L312 108 392 196 336 246 304 212 308 410Q200 430 92 410L96 212 64 246 8 196 88 108Z"/>
+          <path class="ln" d="M138 92C152 144 248 144 262 92" stroke-width="4"/>
+          <circle class="skin" cx="170" cy="172" r="21"/><circle class="skin" cx="230" cy="172" r="21"/>
+          <g id="pupils"><circle cx="170" cy="172" r="9"/><circle cx="230" cy="172" r="9"/></g>
+          <path class="ln" d="M182 206q18 19 36 0" stroke-width="6"/>
+          <image id="print" x="132" y="240" width="136" height="150" preserveAspectRatio="xMidYMid slice"/>
+        </svg>
+      </button>
+      <div id="hung"></div>
+    </div>
+  </section>
+
+  <div class="tape">
+    <div class="tilt" dir="ltr" aria-hidden="true"><div class="tape-in"></div></div>
+    <button id="pause" type="button" aria-pressed="false"><span></span></button>
+  </div>
+
+  <section class="work" id="work">
+    <h2 data-t="workTitle"></h2>
+    <p class="lead" data-t="workLead"></p>
+    <div class="folders"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div>
+      <h2 data-c="about.title"></h2>
+      <p data-c="about.text"></p>
+      <div class="care">
+        <svg viewBox="0 0 230 44" aria-hidden="true"><path d="M4 12l6 26h32l6-26q-6 8-11 0t-11 0-11 0-11 0M72 6h36v34H72zM82 23a8 8 0 1 0 16 0 8 8 0 1 0-16 0M130 38h46l-7-20h-24q-14 4-15 20zM145 18l2-8h20l2 8M214 6l-18 32h32z"/></svg>
+        <p><b data-t="tools"></b> <span id="tools" dir="ltr"></span></p>
+        <p data-t="care"></p>
+      </div>
+    </div>
+    <figure class="tag"><i></i><img id="photo" alt=""></figure>
+  </section>
+
+  <section class="services">
+    <h2 data-t="servicesTitle"></h2>
+    <ul></ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2 data-c="contact.title"></h2>
+      <p data-c="contact.text"></p>
+      <a class="btn" data-wa data-t="whatsappMe"></a>
+      <div class="social"></div>
+    </div>
+    <form>
+      <label><span data-t="fName"></span><input name="name" autocomplete="name" required></label>
+      <label><span data-t="fKind"></span><select name="kind"></select></label>
+      <label><span data-t="fIdea"></span><textarea name="idea" rows="4" required></textarea></label>
+      <button class="btn" data-t="send"></button>
+    </form>
+  </section>
+</main>
+
+<footer><span data-c="name"></span> <span id="year"></span></footer>
+
+<dialog aria-labelledby="dtitle">
+  <div class="dhead"><h2 id="dtitle"></h2><button type="button" id="close" data-t="close"></button></div>
+  <div class="shots"></div>
+</dialog>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
